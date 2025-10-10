@@ -5,7 +5,7 @@ import Container from '../Layout/Container'
 
 const Plan = () => {
     return (
-        <div className='py-[100px] bg-[#F9F9FB]'>
+        <div className='py-[38px] bg-[#F9F9FB]'>
             <Container>
                   <div className='text-center'>
                         <h2 className='font-open font-bold text-[48px] text-black-color'> Choose The Right Plan</h2>
