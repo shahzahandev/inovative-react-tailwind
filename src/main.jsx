@@ -9,6 +9,8 @@ import Success from './components/Success/Success.jsx';
 import Choose from './components/Choose/Choose.jsx';
 import Plan from './components/Plan/Plan.jsx';
 import Also from './components/Also/Also.jsx';
+import Footer from './components/Footer/Footer.jsx';
+import Slider from './components/Slider/Slider.jsx';
 
 const router = createBrowserRouter ([
   {
@@ -20,6 +22,8 @@ const router = createBrowserRouter ([
       { path: "/choose", Component: Choose},
       { path: "/plan", Component: Plan},
       { path: "/also", Component: Also},
+      {path:"/contact", Component:Footer},
+      {path: "slider", Component:Slider}
     ]
 
   }

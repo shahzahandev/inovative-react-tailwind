@@ -17,7 +17,7 @@ const Also = () => {
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">By Tomas Nikelson </a></li>
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">Posted 5 Hours Ago  </a></li>
                             </ul>
-                            <h2 className='font-bold font-open text-2xl md:text-[30px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
+                            <h2 className='font-bold font-open md:text-[30px] text-[16px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
                                 Payments For Services In Panama</h2>
                             <div className="inline-block group z-[11] relative mt-[20px] transition-all duration-300 ml-3">
                                 <a href="" className="py-[12px] pl-[12px] ml-[-10px] font-open text-[18px] leading-[24px] text-black-color font-bold transition-all duration-500 hover:text-[#E6E5F3]">Read more</a>
@@ -34,7 +34,7 @@ const Also = () => {
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">By Tomas Nikelson </a></li>
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">Posted 5 Hours Ago  </a></li>
                             </ul>
-                            <h2 className='font-bold font-open text-2xl md:text-[30px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
+                            <h2 className='font-bold font-open  md:text-[30px] text-[16px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
                                 Payments For Services In Panama</h2>
                             <div className="inline-block group z-[11] relative mt-[20px] transition-all duration-300 ml-3">
                                 <a href="" className="py-[12px] pl-[12px] ml-[-10px] font-open text-[18px] leading-[24px] text-black-color font-bold transition-all duration-500 hover:text-[#E6E5F3]">Read more</a>
@@ -51,7 +51,7 @@ const Also = () => {
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">By Tomas Nikelson </a></li>
                                 <li className='font-third font-medium text-[14px] md:text-[16px] leading-[25px] text-[#726E9E] transition-all duration-300 hover:font-semibold hover:text-[#1BBF00]'><a href="">Posted 5 Hours Ago  </a></li>
                             </ul>
-                            <h2 className='font-bold font-open text-2xl md:text-[30px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
+                            <h2 className='font-bold font-open  md:text-[30px] text-[16px] md:leading-[55px] md:tracking-[-1.5px] text-black-color w-auto md:w-[504px] mt-[16px]'>Punto Pago Allows Quick And Secure
                                 Payments For Services In Panama</h2>
                             <div className="inline-block group z-[11] relative mt-[20px] transition-all duration-300 ml-3">
                                 <a href="" className="py-[12px] pl-[12px] ml-[-10px] font-open text-[18px] leading-[24px] text-black-color font-bold transition-all duration-500 hover:text-[#E6E5F3]">Read more</a>

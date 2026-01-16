@@ -1,10 +1,17 @@
-import React from 'react'
+import Choose from '../Choose/Choose'
+import Impact from '../Impact/Impact'
 import Container from '../Layout/Container'
+import Plan from '../Plan/Plan'
+import Success from '../Success/Success'
+import Slider from '../Slider/Slider'
+import Do from '../Do/Do'
+import Also from '../Also/Also'
+import Footer from '../Footer/Footer'
 
 const Banner = () => {
   return (
     <div>
-        <div className='relative z-[1] bg-[url(./assets/banner.jpg)] bg-no-repeat bg-cover bg-center pt-[180px] md:pt-[146px] pb-[100px] md:pb-[120px]'>
+        <div className='relative z-[1] bg-[url(./assets/banner.jpg)] bg-no-repeat bg-cover bg-center pt-[180px] md:pt-[146px] pb-[100px] md:pb-[120px] overflow-x-hidden'>
             <div className='z-[-1] absolute top-0 left-0 w-full h-full bg-[#6B62C5]/90'></div>
             <Container>
                 <div className='text-center'>
@@ -17,6 +24,15 @@ const Banner = () => {
                 </div>
             </Container>
         </div>
+          <Success></Success>
+          <Choose></Choose>
+          <Plan></Plan>
+          <Impact></Impact>
+          <Slider></Slider>
+          <Do></Do>
+          <Also></Also>
+          <Footer></Footer>
+          
     </div>
   )
 }

@@ -3,7 +3,7 @@ import Container from '../Layout/Container'
 
 const Choose = () => {
     return (
-        <div className='z-[1] relative pt-[150px] md:pt-[130px] pb-[40px] md:pb-[81px] bg-bgWhite'>
+        <div className='z-[1] relative pt-[100px] md:pt-[130px] pb-[40px] md:pb-[81px] bg-bgWhite'>
             <img src={element2} alt="" className="absolute top-0 left-0 z-[-1]"/>
             <Container>
                 <div className='md:flex md:justify-between space-y-5 md:space-y-0'>
