@@ -3,7 +3,7 @@ import Container from '../Layout/Container'
 
 const Also = () => {
     return (
-        <div className='z-[999] relative md:py-[10px] bg-[#F9F9FB]'>
+        <div className='z-[999] relative py-[10px] bg-[#F9F9FB]'>
             <img src={element4} alt="" className="z-[-1] absolute bottom-0 left-0"/>
             <Container>
                 <h2 className='pt-[120px] md:ml-[100px] text-center font-open font-bold text-[30px] md:text-[50px] text-[#030314] leading-[65px] tracking-[-2px]'>You May Also Like </h2>

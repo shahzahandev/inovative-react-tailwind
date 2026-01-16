@@ -6,7 +6,7 @@ import Container from '../Layout/Container'
 
 const Slider = () => {
     return (
-        <div className='md:py-[100px] py-[50px] bg-[#F8F8FF]'>
+        <div className='md:py-[100px] py-[120px] bg-[#F8F8FF]'>
             <h2 className='text-center font-open font-bold md:text-[48px] text-3xl md:w-auto w-[320px] mx-auto text-black-color'>What The People Thinks About Us </h2>
             <Container>
                 <div className="relative flex flex-col items-center md:pt-[156px] md:pb-[56px] py-20 bg-[#ffffff] md:mt-[152px] mt-30 shadow-[-15px_30px_50px_0] shadow-[#ABAFC7]/50 rounded-[20px]">

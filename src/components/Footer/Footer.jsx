@@ -3,7 +3,7 @@ import Container from '../Layout/Container'
 
 const Footer = () => {
     return (
-        <div className='md:pt-[170px] pt-[50px] md:pb-[120px] pb-[50px] bg-[#48409C]'>
+        <div className='md:pt-[170px] pt-[120px] md:pb-[120px] pb-[10px] bg-[#48409C]'>
             <Container>
                 <div className='flex md:flex-row flex-col md:space-x-[93px] md:gap-y-0 gap-y-6'>
                     <div className='w-[40%]'>
@@ -42,8 +42,8 @@ const Footer = () => {
                 <div className='flex md:flex-row flex-col justify-between md:pt-[80px] pt-6'>
                     <h3 className='md:block hidden font-for-footer font-normal text-[18px] leading-[180%] text-[#FEFEFE]/70'>@20201 Innovate.All rights reserved.</h3>
                     <div className='flex space-x-[60px]'>
-                        <a href="" className='font-for-footer font-normal md:text-[18px] text-[14px] leading-[180%] text-[#FEFEFE]/70 transition-all duration-300 hover:text-[#FEFEFE]'>Privacy policy</a>
-                        <a href="" className='font-for-footer font-normal md:text-[18px] text-[14px] leading-[180%] text-[#FEFEFE]/70 transition-all duration-300 hover:text-[#FEFEFE]'>Terms & condition</a>
+                        <a href="" className='font-for-footer font-normal md:text-[18px] text-[12px] leading-[180%] text-[#FEFEFE]/70 transition-all duration-300 hover:text-[#FEFEFE]'>Privacy policy</a>
+                        <a href="" className='font-for-footer font-normal md:text-[18px] text-[12px] leading-[180%] text-[#FEFEFE]/70 transition-all duration-300 hover:text-[#FEFEFE]'>Terms & condition</a>
                     </div>
                          <h3 className='md:hidden block font-for-footer font-normal md:text-[18px] text-[14px] leading-[180%] text-[#FEFEFE]/70'>@20201 Innovate.All rights reserved.</h3>
                 </div>
